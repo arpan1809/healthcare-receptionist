@@ -1,0 +1,7 @@
+# Pipecat voice agent (Python 3.10+ required — use: py -3.10 -m venv venv)
+pipecat-ai[cartesia,groq,silero,runner,webrtc]==0.0.108
+python-dotenv>=1.0.1
+pydantic>=2.8.2
+langchain-groq>=0.1.9
+supabase>=2.7.4
+twilio>=9.2.4
